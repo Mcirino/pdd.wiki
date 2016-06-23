@@ -1,1 +1,1 @@
-Welcome to the pdd wiki!
+Welcome to the PaleoDeepDive wiki!
