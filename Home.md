@@ -1,6 +1,8 @@
 # Welcome to the PaleoDeepDive wiki!
 ## What is PaleoDeepDive?
-The PaleoDeepDive (PDD) statistical machine reading and learning system was developed to extract paleontological data from scientific literature, ie. dark data. Dark data includes journals, articles, scanned PDFs, and published compendia. It is documents containing information that the user would like to extract, surrounded by information that is not needed. [DeepDive](https://web.stanford.edu/~netj/tmp/deepdive/) is the base of PDD. DeepDive is a trained system, which means it learns and gets better with repeated iterations and more data. PDD is a variant of DeepDive specializing in extracting data from paleontological literature, and outputting useful fossil data, specifically fossil size data. 
+The PaleoDeepDive (PDD) statistical machine reading and learning system was developed to extract paleontological data from scientific literature, ie. dark data. Dark data includes journals, articles, scanned PDFs, and published compendia. It is documents containing information that the user would like to extract, surrounded by information that is not needed.  
+
+[DeepDive](https://web.stanford.edu/~netj/tmp/deepdive/) is the base of PDD. DeepDive is a trained system, which means it learns and gets better with repeated iterations and more data. PDD is a variant of DeepDive specializing in extracting data from paleontological literature, and outputting useful fossil data, specifically fossil size data. 
   
 PDD makes use of custom paleoscience-focused inference rules to inform the DeepDive learning process. These rules include recognition of taxonomic hierarchy, species and genus names, and geological formations.
   
