@@ -3,3 +3,6 @@ It is possible that PaleoDeepDive was not fully downloaded, which means you can 
 
 **When I try "deepdive do articles" I get an unknown target warning.**  
 Generally, I have found that this means that you have not configured PDD to markup the articles in the input folder, or have not linked to a dataset properly. PDD should already have pre-processed input, so you shouldn't have to run DeepDive for articles anyway. 
+
+**I am having trouble running postgres.**  
+TODO
