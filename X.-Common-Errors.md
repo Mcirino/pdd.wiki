@@ -4,5 +4,5 @@ It is possible that PaleoDeepDive was not fully downloaded, which means you can 
 **When I try "deepdive do articles" I get an unknown target warning.**  
 Generally, I have found that this means that you have not configured PDD to markup the articles in the input folder, or have not linked to a dataset properly. PDD should already have pre-processed input, so you shouldn't have to run DeepDive for articles anyway. 
 
-**I am having trouble running postgres.**  
-TODO
+**I am having trouble running Postgres.**  
+The most common error I got was "could not connect to server." This means something is preventing a connection to your database. Check your listen_address, port, and pg_hba.conf. However, in my case this was actually due to an error with the db.url. Make sure it is set-up to connect to the correct database, especially if you are not using Postgres. More information on common Postgres errors is available [here](http://www.revsys.com/writings/postgresql/errors.html#cannot-connect-remote).
