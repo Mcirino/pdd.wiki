@@ -1,4 +1,5 @@
 # Welcome to the PaleoDeepDive wiki!
+DeepDive documentation is available [here](http://deepdive.stanford.edu/#documentation)
 ## What is PaleoDeepDive?
 The PaleoDeepDive (PDD) statistical machine reading and learning system was developed to extract paleontological data from scientific literature, ie. dark data. Dark data includes journals, articles, scanned PDFs, and published compendia. It is documents containing information that the user would like to extract, surrounded by information that is not needed.  
 
